@@ -1,0 +1,7 @@
+{
+  "name": "Arham Exim Global Logistics-Part_02",
+  "description": "An enterprise-grade, AI-powered digital logistics platform for global supply chain solutions, specializing in customs clearance, freight forwarding, and international trade between India and China.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
